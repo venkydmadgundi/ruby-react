@@ -13,7 +13,6 @@ import TodoList from "./TodoList"
 import GitHubRepos from "./GitHubRepos"
 import DynamicForm from "./DynamicForm"
 import Pagination from "./Pagination"
-import useFetch from "./useFetch"
 
 const ReportingTab = () => {
   const [period, setPeriod] = useState("Month");
@@ -131,10 +130,6 @@ const ReportingTab = () => {
       <GitHubRepos></GitHubRepos> */}
       <DynamicForm></DynamicForm>
       <Pagination></Pagination>
-      <useFetch></useFetch>
-      
-
-
     </div>
   );
 };
